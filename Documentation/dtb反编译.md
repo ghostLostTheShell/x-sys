@@ -1,0 +1,1 @@
+./dtc -I dtb -O dts *.dtb -o *.dts

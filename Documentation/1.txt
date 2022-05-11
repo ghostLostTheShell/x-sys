@@ -1,0 +1,2 @@
+sudo mount /dev/mmcblk0p3 /mnt/tmp/ && sudo cp tinker_board_2s.dtb /mnt/tmp/ && sudo umount  /mnt/tmp/
+sudo mount /dev/mmcblk0p3 /mnt/tmp/ && sudo cp Image  /mnt/tmp/ && sudo umount  /mnt/tmp/
