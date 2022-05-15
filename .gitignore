@@ -1,0 +1,9 @@
+.*
+/debian_os_tmp_cache
+/out
+*.o
+
+!.gitignore
+
+/include/config/
+/include/generated/
