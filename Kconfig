@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: GPL-2.0
+#
+# For a description of the syntax of this configuration file,
+#
+mainmenu "X-SYS $(XSYSVERSION) Configuration"
+
+source "package/Kconfig"
+source "bootloader/Kconfig"
+source "kernel/Kconfig"
+source "tool/Kconfig"
+source "scripts/build_debain/Kconfig"
+
