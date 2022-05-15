@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: GPL-2.0
+
+menu "Kernel"
+
+choice
+    prompt "Kernel"
+
+    help
+      Kernel
+
+    config TINKER_BOARD_2S_KERNEL
+        bool "tinker_board_2s_kernel"
+
+    config LINUX_KERNEL
+        bool "Linux Kernel"
+
+endchoice
+
+endmenu
+
