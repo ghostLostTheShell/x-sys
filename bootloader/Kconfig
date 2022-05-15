@@ -1,0 +1,22 @@
+# SPDX-License-Identifier: GPL-2.0
+
+menu "Bootloader"
+
+choice
+    prompt "Bootloader"
+
+    help
+      Bootloader
+
+    config TINKER_BOARD_2_UBOOT
+        bool "tinker board uboot"
+
+    config U-BOOT
+        bool "Das U-Boot -- the Universal Boot Loader"
+
+endchoice
+
+endmenu
+
+
+
