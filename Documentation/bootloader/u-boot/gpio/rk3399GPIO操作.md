@@ -44,3 +44,10 @@ writel(reg_gpio0_dr | (1 << 3), 0xff720000); //设置数据寄存器的值为1
 
 
 writel 定义在 #include <asm/io.h>
+
+
+	uint32_t reg_gpio0_ddr = readl((void *)0xff720004); // 需要保留其它引脚的状态所有要把当前GPIO0的所有引脚状态读出来
+	uint32_t reg_gpio0_dr = readl((void *)0xff720000);
+
+	writel(reg_gpio0_ddr | (1 << 3), 0xff720004); //设置方向寄存器的值为1
+	writel(reg_gpio0_dr | (1 << 3), 0xff720000); //设置数据寄存器的值为1
