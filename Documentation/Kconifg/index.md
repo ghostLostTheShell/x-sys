@@ -123,3 +123,11 @@ config LOG_BUF_SHIFT
 	default 17
 	depends on PRINTK
 ```
+
+## imply
+
+弱反向依赖
+
+```txt
+
+```

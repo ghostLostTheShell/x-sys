@@ -1,4 +1,12 @@
-参考：
+## 
+
+
+## TPL
+
+## SPL (Secondary programloader/)
+
+
+## 参考：
 
 [uboot启动流程分析](https://zhuanlan.zhihu.com/p/477194749)
 https://blog.csdn.net/weixin_45309916/article/details/109240625

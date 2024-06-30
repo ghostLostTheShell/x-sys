@@ -1,0 +1,72 @@
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="604px" height="768px" viewBox="-0.5 -0.5 604 768" content="&lt;mxfile&gt;&lt;diagram id=&quot;McsgKqifOtEISnjM8665&quot; name=&quot;Page-1&quot;&gt;7ZdNb6MwEIZ/DZeVdgUGkuyxoR97aKXV5rDHyIsdsGp7kHFC0l+/YzAhlESK2qqnSlGEX4/tmfexTRLEmdo/GFqVT8C4DEjI9kF8GxASL+b47YRDJ8xnPzuhMIJ1UjgIK/HCOzHq1a1gvPZaJ1kAaUU1FnPQmud2pFFjoBmHbUCykVDRgo/ScMIqp5JPwv4KZstOXZD5oP/ioij7laO+PkX7YD9xXVIGzYkU3wVxZgBs96T2GZfOu7Ev9xd6j4kZru01A0g3YEfl1temgG0lX1eS2g0YtWZG7Ljx2dpDbwEmXrnHrZL3hip8XDalsHxV0dzpDYJHrbRKYity3d6paBa6jt4fssDWNG1fCS5t+f5E8mU8cFDcmgOG+N65t9hvKTLzMJoBUNrvn/IETpLO/Mbwm6I4Tj34hg/euvM2xhMbYbNmfCdyvsaYiXmNUJJqZ9oGtF35HudLXgrJHukBti6/2tL8uW8tSzDiBeNpbyl2G+uPB5m52YSUGUgwKGhoFxgGrdxkfhnDaxz2uzc8eiU90f0o8JHWtk8QpKRVLf61KbuBippC6CVYC8oHXYB3BvFFnmlCRkC/J8kEaJScARrF4fuBJhOgAcGqQt1u9Rt3t5TUBOkyJkF6OwGMZduWj4Fn/grIGUZUikJjU/KNG+Z8E3jb3HjZgjtKNZ4soYvHNuY2GZQ/vnYnAY7dyPZGKQVjXDuEYKml/45brAKhbetNusQPupWFP9K2jAzb0dDGjws3NgONtVDRouO4GRruNsR1nOPznI8H9Tqs5AOOaXqBqj1UX1Q/lGpKPo/q/ALVHFRFbXdRObbOBXzbfIF9D9j54vPAzi6AZeiPQ5qR4CbcgXvBht++oL4dahRe+W59A1VsDj9n276T/wTx3X8=&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <defs>
+        <clipPath id="mx-clip-467-31-132-26-0">
+            <rect x="467" y="31" width="132" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-467-57-132-26-0">
+            <rect x="467" y="57" width="132" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-467-83-132-26-0">
+            <rect x="467" y="83" width="132" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-467-109-132-26-0">
+            <rect x="467" y="109" width="132" height="26"/>
+        </clipPath>
+    </defs>
+    <g>
+        <path d="M 0 311 L 160 311 L 160 324 L 150 339 L 0 339 Z" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
+        <path d="M 160 311 L 510 311 L 510 767 L 0 767 L 0 339" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 158px; height: 1px; padding-top: 325px; margin-left: 1px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+                                module_platform_driver
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="80" y="329" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="12px" text-anchor="middle">
+                    module_platform_driver
+                </text>
+            </switch>
+        </g>
+        <path d="M 463 26 L 463 0 L 603 0 L 603 26" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
+        <path d="M 463 26 L 463 130 L 603 130 L 603 26" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 463 26 L 603 26" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" text-anchor="middle" font-size="12px">
+            <text x="532.5" y="17.5">
+                of_device_id
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-467-31-132-26-0)" font-size="12px">
+            <text x="468.5" y="43.5">
+                + name: char[32]
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-467-57-132-26-0)" font-size="12px">
+            <text x="468.5" y="69.5">
+                + type: char[32]
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-467-83-132-26-0)" font-size="12px">
+            <text x="468.5" y="95.5">
+                + compatible: [128]
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-467-109-132-26-0)" font-size="12px">
+            <text x="468.5" y="121.5">
+                + data: void *
+            </text>
+        </g>
+    </g>
+    <switch>
+        <g requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"/>
+        <a transform="translate(0,-5)" xlink:href="https://www.diagrams.net/doc/faq/svg-export-text-problems" target="_blank">
+            <text text-anchor="middle" font-size="10px" x="50%" y="100%">
+                Viewer does not support full SVG 1.1
+            </text>
+        </a>
+    </switch>
+</svg>

@@ -1,0 +1,78 @@
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="251px" height="238px" viewBox="-0.5 -0.5 251 238" content="&lt;mxfile&gt;&lt;diagram id=&quot;LL_FRvtnmygagaQ-tn9W&quot; name=&quot;Page-1&quot;&gt;7ZjBbqMwEIafhsseVmAgSY8N7e4eUmm1OewxcrEDVgyDjNOQPv2OwUBoEilqteSChCLP7xnbM98QOXH8KKt+KlqkL8C4dIjLKsd/cggJAoKfRjg2QjjzGiFRgjXSibAW79yKrlX3gvFy4KgBpBbFUIwhz3msBxpVCg5Dty3I4a4FTfiZsI6pPFf/CqbTRl2Qea//4iJJ25292UMzk9HW2WZSppTB4UTynx0/UgC6GWVVxKWpXVuXJu7HldnuYIrn+pYAC+KNyr3NTe38aiNIbM+nj23S5UFkkuZoLbeQ67WdcdGOUyHZih5hbzYtNY13rbVMQYl39KcSpzwUcFppy5TMzGpCyggkKBRyqDfog9ZmMbuN4iWG/W6T8z5IL7QaOK5oqdsDgpS0KMVrfWQTmFGViHwJWkNmnWwpuNK8ulpOr4OEzc0h41od0cUGdB1qGztY2CUOfZuQ0PqkJy1C/MC2p23NpFu7p4cDC/AyTP8MpkOWZk1GC8d/NJ4k3hhLc3XGF7PWNR4FO/6BxwVEVIokR1PyrQkzZRP4hjxaWUNhFitoLPJkVfs8Bb3yx6ZuJMDYrazfglQwxnNDEDTV9LXrsAJEruvShEt8sIKR+z10Qjx4hLbX2/gYd6UjyDEXKmpyHHvhwE0/3IaZXMZssWLb3kZ19nWowRWojL81THEgYo6DbxPSzyMNyXhIZ1eQlhBvGNao4dp+EW86eUL8JcTzxXiI5xPieyD23GA8xouJ8V0Y++54jB8mxndhHI54w2rv7BPkkSEvRrxzhRPju/xScv/fpQvN/o+Seu7k3yb/+R8=&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <defs>
+        <clipPath id="mx-clip-4-31-242-26-0">
+            <rect x="4" y="31" width="242" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-57-242-26-0">
+            <rect x="4" y="57" width="242" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-83-242-26-0">
+            <rect x="4" y="83" width="242" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-109-242-26-0">
+            <rect x="4" y="109" width="242" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-135-242-26-0">
+            <rect x="4" y="135" width="242" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-161-242-26-0">
+            <rect x="4" y="161" width="242" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-187-242-26-0">
+            <rect x="4" y="187" width="242" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-213-242-26-0">
+            <rect x="4" y="213" width="242" height="26"/>
+        </clipPath>
+    </defs>
+    <g>
+        <path d="M 0 26 L 0 0 L 250 0 L 250 26" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
+        <path d="M 0 26 L 0 234 L 250 234 L 250 26" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 0 26 L 250 26" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" text-anchor="middle" font-size="12px">
+            <text x="124.5" y="17.5">
+                rk3x_i2c
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-31-242-26-0)" font-size="12px">
+            <text x="5.5" y="43.5">
+                + adap: i2c_adapter
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-57-242-26-0)" font-size="12px">
+            <text x="5.5" y="69.5">
+                + dev: device *
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-83-242-26-0)" font-size="12px">
+            <text x="5.5" y="95.5">
+                + soc_data: rk3x_i2c_soc_data *
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-109-242-26-0)" font-size="12px">
+            <text x="5.5" y="121.5">
+                + soc_data: rk3x_i2c_soc_data *
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-135-242-26-0)" font-size="12px">
+            <text x="5.5" y="147.5">
+                + soc_data: rk3x_i2c_soc_data *
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-161-242-26-0)" font-size="12px">
+            <text x="5.5" y="173.5">
+                + soc_data: rk3x_i2c_soc_data *
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-187-242-26-0)" font-size="12px">
+            <text x="5.5" y="199.5">
+                + soc_data: rk3x_i2c_soc_data *
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-213-242-26-0)" font-size="12px">
+            <text x="5.5" y="225.5">
+                + soc_data: rk3x_i2c_soc_data *
+            </text>
+        </g>
+    </g>
+</svg>

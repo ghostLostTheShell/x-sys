@@ -1,0 +1,365 @@
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1275px" height="1214px" viewBox="-0.5 -0.5 1275 1214" content="&lt;mxfile&gt;&lt;diagram id=&quot;WJnG65umJe04Mulkf_NN&quot; name=&quot;Page-1&quot;&gt;ddHBEoIgEADQr+Fu0JidzerSyUNnxt2EGXQdpNH6+nTAjKlOLI9lYYGJvBlPVnbqQoCG8QRGJg6M80263U/DLA8vWZp5qK0GT8kKpX5i2LnoXQP2wTw5IuN0F2NFbYuVi0xaS0OcdiMDEXSyxugaM5SVNPiVdtXgVOiC71Y/o67VcvImDQ03ckkOhXslgYYPEgUTuSVyPmrGHM38ePG7HP+svi9msXU/NkzBWnuaRD8kihc=&lt;/diagram&gt;&lt;diagram id=&quot;ZSpF5W01c4YgQg7NryRH&quot; name=&quot;gmac&quot;&gt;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&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <defs/>
+    <g>
+        <path d="M 229 56 L 229 26 L 551 26 L 551 56" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
+        <path d="M 229 56 L 229 176 L 551 176 L 551 56" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 229 56 L 551 56" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 33px; margin-left: 390px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: none; text-decoration: underline; white-space: nowrap;">
+                                rk_gmac_dwmac_driver
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="390" y="45" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="12px" text-anchor="middle" text-decoration="underline">
+                    rk_gmac_dwmac_driver
+                </text>
+            </switch>
+        </g>
+        <rect x="229" y="56" width="322" height="40" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" text-anchor="middle" font-size="14px">
+            <text x="389.5" y="81.5">
+                probe
+            </text>
+        </g>
+        <rect x="229" y="96" width="322" height="40" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" text-anchor="middle" font-size="14px">
+            <text x="389.5" y="121.5">
+                remove = rk_gmac_remove
+            </text>
+        </g>
+        <rect x="229" y="136" width="322" height="40" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" text-anchor="middle" font-size="14px">
+            <text x="389.5" y="161.5">
+                driver
+            </text>
+        </g>
+        <path d="M 154 24 L 160 30 L 154 36 Z" fill="#000000" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 0 46 L 229 46" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 46px; margin-left: 99px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: none; background-color: rgb(255, 255, 255); white-space: nowrap;">
+                                <font style="font-size: 14px">
+                                    struct platform_driver
+                                </font>
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="99" y="50" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="11px" text-anchor="middle">
+                    struct platform_driver
+                </text>
+            </switch>
+        </g>
+        <path d="M 1034 38 L 1034 8 L 1273 8 L 1273 38" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 1034 38 L 1034 118 L 1273 118 L 1273 38" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 1034 38 L 1273 38" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 15px; margin-left: 1154px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 14px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: none; text-decoration: underline; white-space: nowrap;">
+                                driver
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="1154" y="29" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="14px" text-anchor="middle" text-decoration="underline">
+                    driver
+                </text>
+            </switch>
+        </g>
+        <rect x="1034" y="38" width="239" height="40" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" text-anchor="middle" font-size="14px">
+            <text x="1153" y="63.5">
+                name = "rk_gmac-dwmac"
+            </text>
+        </g>
+        <rect x="1034" y="78" width="239" height="40" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" text-anchor="middle" font-size="14px">
+            <text x="1153" y="103.5">
+                pm
+            </text>
+        </g>
+        <path d="M 805 15 L 1034 15" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 15px; margin-left: 904px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: none; background-color: rgb(255, 255, 255); white-space: nowrap;">
+                                <span style="font-size: 14px">
+                                    struct device_driver
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="904" y="19" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="11px" text-anchor="middle">
+                    struct device_driver
+                </text>
+            </switch>
+        </g>
+        <path d="M 970 0 L 976 6 L 970 12 Z" fill="#000000" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 660 163 L 561.12 163" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="none"/>
+        <path d="M 552.12 163 L 561.12 158.5 L 561.12 167.5 Z" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 163px; margin-left: 615px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 14px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: none; background-color: rgb(255, 255, 255); white-space: nowrap;">
+                                <span>
+                                    driver
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="615" y="168" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="14px" text-anchor="middle">
+                    driver
+                </text>
+            </switch>
+        </g>
+        <path d="M 248 292 L 368 292 L 368 307 L 358 322 L 248 322 Z" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 368 292 L 1180 292 L 1180 1212 L 248 1212 L 248 322" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 113px; height: 1px; padding-top: 307px; margin-left: 255px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: left;">
+                            <div style="display: inline-block; font-size: 14px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: none; white-space: normal; overflow-wrap: normal;">
+                                <span style="text-align: center">
+                                    rk_gmac_probe
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="255" y="311" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="14px">
+                    rk_gmac_probe
+                </text>
+            </switch>
+        </g>
+        <path d="M 741 78 L 561.12 78" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="none"/>
+        <path d="M 552.12 78 L 561.12 73.5 L 561.12 82.5 Z" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 76px; margin-left: 626px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 14px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: none; background-color: rgb(255, 255, 255); white-space: nowrap;">
+                                rk_gmac_probe
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="626" y="81" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="14px" text-anchor="middle">
+                    rk_gmac_probe
+                </text>
+            </switch>
+        </g>
+        <path d="M 786 400.5 L 786 469.63" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 786 474.88 L 782.5 467.88 L 786 469.63 L 789.5 467.88 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <ellipse cx="786" cy="361" rx="39" ry="39.5" fill="#ffffff" stroke="#000000" pointer-events="none"/>
+        <rect x="261" y="391" width="248" height="30" rx="5" ry="5" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-dasharray="3 3" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 406px; margin-left: 385px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 14px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: none; white-space: nowrap;">
+                                plat_dat: struct plat_stmmacenet_data
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="385" y="410" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="14px" text-anchor="middle">
+                    plat_dat: struct plat_stmmacenet_da...
+                </text>
+            </switch>
+        </g>
+        <rect x="261" y="437" width="252" height="36" rx="5" ry="5" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-dasharray="3 3" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 444px; margin-left: 387px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 14px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: none; white-space: nowrap;">
+                                stmmac_res: struct stmmac_resources
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="387" y="458" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="14px" text-anchor="middle">
+                    stmmac_res: struct stmmac_resources
+                </text>
+            </switch>
+        </g>
+        <rect x="261" y="494" width="249" height="31" rx="5" ry="5" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-dasharray="3 3" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 501px; margin-left: 386px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 14px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: none; white-space: nowrap;">
+                                data: struct rk_gmac_ops
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="386" y="515" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="14px" text-anchor="middle">
+                    data: struct rk_gmac_ops
+                </text>
+            </switch>
+        </g>
+        <path d="M 786 536 L 786 599.63" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 786 604.88 L 782.5 597.88 L 786 599.63 L 789.5 597.88 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <rect x="633" y="476" width="306" height="60" fill="none" stroke="rgb(0, 0, 0)" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 304px; height: 1px; padding-top: 506px; margin-left: 634px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 14px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: none; white-space: normal; overflow-wrap: normal;">
+                                of_device_get_match_data(&amp;pdev-&gt;dev)
+                                <br/>
+                                获取平台设备
+                                <span>
+                                    rk_gmac_ops
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="786" y="510" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="14px" text-anchor="middle">
+                    of_device_get_match_data(&amp;pdev-&gt;dev)...
+                </text>
+            </switch>
+        </g>
+        <rect x="261" y="346" width="270" height="30" rx="5" ry="5" fill="none" stroke="rgb(0, 0, 0)" stroke-dasharray="3 3" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 353px; margin-left: 396px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 14px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: none; white-space: nowrap;">
+                                pdev: struct platform_device [函数参数]
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="396" y="367" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="14px" text-anchor="middle">
+                    pdev: struct platform_device [函数参数]
+                </text>
+            </switch>
+        </g>
+        <path d="M 633 521 L 568 521 L 512.19 509.93" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 518.64 507.65 L 511.1 509.72 L 517.28 514.51" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 522px; margin-left: 578px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 14px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: none; background-color: rgb(255, 255, 255); white-space: nowrap;">
+                                改变状态
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="578" y="527" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="14px" text-anchor="middle">
+                    改变状态
+                </text>
+            </switch>
+        </g>
+        <path d="M 746 646 L 656.37 646" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 651.12 646 L 658.12 642.5 L 656.37 646 L 658.12 649.5 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 647px; margin-left: 711px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 14px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: none; background-color: rgb(255, 255, 255); white-space: nowrap;">
+                                0
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="711" y="652" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="14px" text-anchor="middle">
+                    0
+                </text>
+            </switch>
+        </g>
+        <path d="M 788.34 683.66 L 793.99 774.64" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 794.32 779.88 L 790.39 773.11 L 793.99 774.64 L 797.38 772.68 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 720px; margin-left: 792px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 14px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: none; background-color: rgb(255, 255, 255); white-space: nowrap;">
+                                非0
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="792" y="724" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="14px" text-anchor="middle">
+                    非0
+                </text>
+            </switch>
+        </g>
+        <path d="M 786 606 L 826 646 L 786 686 L 746 646 Z" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 78px; height: 1px; padding-top: 646px; margin-left: 747px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 14px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: none; white-space: normal; overflow-wrap: normal;">
+                                data
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="786" y="650" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="14px" text-anchor="middle">
+                    data
+                </text>
+            </switch>
+        </g>
+        <ellipse cx="635" cy="646" rx="15" ry="15" fill="none" stroke="rgb(0, 0, 0)" pointer-events="none"/>
+        <path d="M 624.35 635.35 L 645.65 656.65" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 645.65 635.35 L 624.35 656.65" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <rect x="613.5" y="781" width="365.5" height="60" fill="none" stroke="rgb(0, 0, 0)" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 364px; height: 1px; padding-top: 811px; margin-left: 615px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 14px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: none; white-space: normal; overflow-wrap: normal;">
+                                stmmac_get_platform_resources(&amp;pdev-&gt;dev)
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="796" y="815" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="14px" text-anchor="middle">
+                    stmmac_get_platform_resources(&amp;pdev-&gt;dev)
+                </text>
+            </switch>
+        </g>
+    </g>
+    <switch>
+        <g requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"/>
+        <a transform="translate(0,-5)" xlink:href="https://www.diagrams.net/doc/faq/svg-export-text-problems" target="_blank">
+            <text text-anchor="middle" font-size="10px" x="50%" y="100%">
+                Viewer does not support full SVG 1.1
+            </text>
+        </a>
+    </switch>
+</svg>

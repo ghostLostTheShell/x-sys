@@ -1,0 +1,709 @@
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1226px" height="1860px" viewBox="-0.5 -0.5 1226 1860" content="&lt;mxfile&gt;&lt;diagram id=&quot;McsgKqifOtEISnjM8665&quot; name=&quot;Page-1&quot;&gt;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&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <defs>
+        <clipPath id="mx-clip-4-717-276-26-0">
+            <rect x="4" y="717" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-743-276-26-0">
+            <rect x="4" y="743" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-769-276-26-0">
+            <rect x="4" y="769" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-795-276-26-0">
+            <rect x="4" y="795" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-821-276-26-0">
+            <rect x="4" y="821" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-847-276-26-0">
+            <rect x="4" y="847" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-873-276-26-0">
+            <rect x="4" y="873" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-899-276-26-0">
+            <rect x="4" y="899" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-925-276-26-0">
+            <rect x="4" y="925" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-951-276-26-0">
+            <rect x="4" y="951" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-977-276-26-0">
+            <rect x="4" y="977" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1003-276-26-0">
+            <rect x="4" y="1003" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1029-276-26-0">
+            <rect x="4" y="1029" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1055-276-26-0">
+            <rect x="4" y="1055" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1081-276-26-0">
+            <rect x="4" y="1081" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1107-276-26-0">
+            <rect x="4" y="1107" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1133-276-26-0">
+            <rect x="4" y="1133" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1159-276-26-0">
+            <rect x="4" y="1159" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1185-276-26-0">
+            <rect x="4" y="1185" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1211-276-26-0">
+            <rect x="4" y="1211" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1237-276-26-0">
+            <rect x="4" y="1237" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1263-276-26-0">
+            <rect x="4" y="1263" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1289-276-26-0">
+            <rect x="4" y="1289" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1315-276-26-0">
+            <rect x="4" y="1315" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1341-276-26-0">
+            <rect x="4" y="1341" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1367-276-26-0">
+            <rect x="4" y="1367" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1393-276-26-0">
+            <rect x="4" y="1393" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1419-276-26-0">
+            <rect x="4" y="1419" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1445-276-26-0">
+            <rect x="4" y="1445" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1471-276-26-0">
+            <rect x="4" y="1471" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1497-276-26-0">
+            <rect x="4" y="1497" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1523-276-26-0">
+            <rect x="4" y="1523" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1549-276-26-0">
+            <rect x="4" y="1549" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1575-276-26-0">
+            <rect x="4" y="1575" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1601-276-26-0">
+            <rect x="4" y="1601" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1627-276-26-0">
+            <rect x="4" y="1627" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1653-276-26-0">
+            <rect x="4" y="1653" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1679-276-26-0">
+            <rect x="4" y="1679" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1705-276-26-0">
+            <rect x="4" y="1705" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1731-276-26-0">
+            <rect x="4" y="1731" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1757-276-26-0">
+            <rect x="4" y="1757" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1783-276-26-0">
+            <rect x="4" y="1783" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1809-276-26-0">
+            <rect x="4" y="1809" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-4-1835-276-26-0">
+            <rect x="4" y="1835" width="276" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-936-390-263-26-0">
+            <rect x="936" y="390" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-936-416-263-26-0">
+            <rect x="936" y="416" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-936-442-263-26-0">
+            <rect x="936" y="442" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-936-468-263-26-0">
+            <rect x="936" y="468" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-936-494-263-26-0">
+            <rect x="936" y="494" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-936-520-263-26-0">
+            <rect x="936" y="520" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-936-546-263-26-0">
+            <rect x="936" y="546" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-936-572-263-26-0">
+            <rect x="936" y="572" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-936-598-263-26-0">
+            <rect x="936" y="598" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-936-624-263-26-0">
+            <rect x="936" y="624" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-936-650-263-26-0">
+            <rect x="936" y="650" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-936-676-263-26-0">
+            <rect x="936" y="676" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-936-702-263-26-0">
+            <rect x="936" y="702" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-958-1044-263-26-0">
+            <rect x="958" y="1044" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-958-1070-263-26-0">
+            <rect x="958" y="1070" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-958-1096-263-26-0">
+            <rect x="958" y="1096" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-958-1122-263-26-0">
+            <rect x="958" y="1122" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-958-1148-263-26-0">
+            <rect x="958" y="1148" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-958-1174-263-26-0">
+            <rect x="958" y="1174" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-958-1200-263-26-0">
+            <rect x="958" y="1200" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-958-1226-263-26-0">
+            <rect x="958" y="1226" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-958-1252-263-26-0">
+            <rect x="958" y="1252" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-958-1278-263-26-0">
+            <rect x="958" y="1278" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-958-1304-263-26-0">
+            <rect x="958" y="1304" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-958-1330-263-26-0">
+            <rect x="958" y="1330" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-958-1356-263-26-0">
+            <rect x="958" y="1356" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-958-1382-263-26-0">
+            <rect x="958" y="1382" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-958-1408-263-26-0">
+            <rect x="958" y="1408" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-958-1749-263-26-0">
+            <rect x="958" y="1749" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-958-1775-263-26-0">
+            <rect x="958" y="1775" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-958-1801-263-26-0">
+            <rect x="958" y="1801" width="263" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-958-1827-263-26-0">
+            <rect x="958" y="1827" width="263" height="26"/>
+        </clipPath>
+    </defs>
+    <g>
+        <path d="M 0 712 L 0 686 L 284 686 L 284 712" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
+        <path d="M 0 712 L 0 1856 L 284 1856 L 284 712" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 0 712 L 284 712" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" text-anchor="middle" font-size="12px">
+            <text x="141.5" y="703.5">
+                device
+            </text>
+        </g>
+        <rect x="0" y="712" width="284" height="26" fill="none" stroke="rgb(0, 0, 0)" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-717-276-26-0)" font-size="12px">
+            <text x="5.5" y="729.5">
+                + *parent: device
+            </text>
+        </g>
+        <rect x="0" y="738" width="284" height="26" fill="none" stroke="rgb(0, 0, 0)" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-743-276-26-0)" font-size="12px">
+            <text x="5.5" y="755.5">
+                + *p: device_private
+            </text>
+        </g>
+        <rect x="0" y="764" width="284" height="26" fill="none" stroke="rgb(0, 0, 0)" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-769-276-26-0)" font-size="12px">
+            <text x="5.5" y="781.5">
+                + kobj
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-795-276-26-0)" font-size="12px">
+            <text x="5.5" y="807.5">
+                + *init_name: char
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-821-276-26-0)" font-size="12px">
+            <text x="5.5" y="833.5">
+                + *type: device_type
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-847-276-26-0)" font-size="12px">
+            <text x="5.5" y="859.5">
+                + mutex: mutex
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-873-276-26-0)" font-size="12px">
+            <text x="5.5" y="885.5">
+                + *bus: bus_type
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-899-276-26-0)" font-size="12px">
+            <text x="5.5" y="911.5">
+                + *driver: device_driver
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-925-276-26-0)" font-size="12px">
+            <text x="5.5" y="937.5">
+                + *platform_data: void
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-951-276-26-0)" font-size="12px">
+            <text x="5.5" y="963.5">
+                + *driver_data: void
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-977-276-26-0)" font-size="12px">
+            <text x="5.5" y="989.5">
+                + links: dev_links_info
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1003-276-26-0)" font-size="12px">
+            <text x="5.5" y="1015.5">
+                + power: dev_pm_info
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1029-276-26-0)" font-size="12px">
+            <text x="5.5" y="1041.5">
+                + *pm_domain: dev_pm_domain
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1055-276-26-0)" font-size="12px">
+            <text x="5.5" y="1067.5">
+                + *msi_domain: irq_domain
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1081-276-26-0)" font-size="12px">
+            <text x="5.5" y="1093.5">
+                + *pins: dev_pin_info
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1107-276-26-0)" font-size="12px">
+            <text x="5.5" y="1119.5">
+                + msi_list: list_head
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1133-276-26-0)" font-size="12px">
+            <text x="5.5" y="1145.5">
+                + numa_node: int
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1159-276-26-0)" font-size="12px">
+            <text x="5.5" y="1171.5">
+                + *dma_ops: dma_map_ops
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1185-276-26-0)" font-size="12px">
+            <text x="5.5" y="1197.5">
+                + *dma_mask: u64
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1211-276-26-0)" font-size="12px">
+            <text x="5.5" y="1223.5">
+                + coherent_dma_mask: u64
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1237-276-26-0)" font-size="12px">
+            <text x="5.5" y="1249.5">
+                + dma_pfn_offset: unsigned long
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1263-276-26-0)" font-size="12px">
+            <text x="5.5" y="1275.5">
+                + *dma_parms: device_dma_parameters
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1289-276-26-0)" font-size="12px">
+            <text x="5.5" y="1301.5">
+                + dma_pools: list_head
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1315-276-26-0)" font-size="12px">
+            <text x="5.5" y="1327.5">
+                + *dma_mem: dma_coherent_mem
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1341-276-26-0)" font-size="12px">
+            <text x="5.5" y="1353.5">
+                + *cma_area: cma
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1367-276-26-0)" font-size="12px">
+            <text x="5.5" y="1379.5">
+                + *removed_mem: removed_region
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1393-276-26-0)" font-size="12px">
+            <text x="5.5" y="1405.5">
+                + archdata: dev_archdata
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1419-276-26-0)" font-size="12px">
+            <text x="5.5" y="1431.5">
+                + *of_node: device_node
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1445-276-26-0)" font-size="12px">
+            <text x="5.5" y="1457.5">
+                + *fwnode: fwnode_handle
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1471-276-26-0)" font-size="12px">
+            <text x="5.5" y="1483.5">
+                + devt: dev_t
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1497-276-26-0)" font-size="12px">
+            <text x="5.5" y="1509.5">
+                + id: u32
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1523-276-26-0)" font-size="12px">
+            <text x="5.5" y="1535.5">
+                + devres_lock: spinlock_t
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1549-276-26-0)" font-size="12px">
+            <text x="5.5" y="1561.5">
+                + devres_head: list_head
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1575-276-26-0)" font-size="12px">
+            <text x="5.5" y="1587.5">
+                + knode_class: klist_node
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1601-276-26-0)" font-size="12px">
+            <text x="5.5" y="1613.5">
+                + *class: class
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1627-276-26-0)" font-size="12px">
+            <text x="5.5" y="1639.5">
+                + **groups: attribute_group
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1653-276-26-0)" font-size="12px">
+            <text x="5.5" y="1665.5">
+                + void	(*release)(struct device *dev)
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1679-276-26-0)" font-size="12px">
+            <text x="5.5" y="1691.5">
+                + *iommu_group: iommu_group
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1705-276-26-0)" font-size="12px">
+            <text x="5.5" y="1717.5">
+                + *iommu_fwspec: iommu_fwspec
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1731-276-26-0)" font-size="12px">
+            <text x="5.5" y="1743.5">
+                + *iommu_group: iommu_group
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1757-276-26-0)" font-size="12px">
+            <text x="5.5" y="1769.5">
+                + offline_disabled: bool
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1783-276-26-0)" font-size="12px">
+            <text x="5.5" y="1795.5">
+                + offline: bool
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1809-276-26-0)" font-size="12px">
+            <text x="5.5" y="1821.5">
+                + of_node_reused: bool
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-4-1835-276-26-0)" font-size="12px">
+            <text x="5.5" y="1847.5">
+                + state_synced: bool
+            </text>
+        </g>
+        <path d="M 932 385 L 932 359 L 1203 359 L 1203 385" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 932 385 L 932 723 L 1203 723 L 1203 385" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 932 385 L 1203 385" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" font-weight="bold" pointer-events="none" text-anchor="middle" font-size="12px">
+            <text x="1067" y="376.5">
+                kobject
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-936-390-263-26-0)" font-size="12px">
+            <text x="937.5" y="402.5">
+                + *name: char
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-936-416-263-26-0)" font-size="12px">
+            <text x="937.5" y="428.5">
+                +	struct list_head	entry
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-936-442-263-26-0)" font-size="12px">
+            <text x="937.5" y="454.5">
+                + *parent: kobject
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-936-468-263-26-0)" font-size="12px">
+            <text x="937.5" y="480.5">
+                + *kset: kset
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-936-494-263-26-0)" font-size="12px">
+            <text x="937.5" y="506.5">
+                + *ktype: kobj_type
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-936-520-263-26-0)" font-size="12px">
+            <text x="937.5" y="532.5">
+                + *sd: kernfs_node
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-936-546-263-26-0)" font-size="12px">
+            <text x="937.5" y="558.5">
+                + kref: kref
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-936-572-263-26-0)" font-size="12px">
+            <text x="937.5" y="584.5">
+                + release: delayed_work
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-936-598-263-26-0)" font-size="12px">
+            <text x="937.5" y="610.5">
+                + state_initialized: unsigned int
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-936-624-263-26-0)" font-size="12px">
+            <text x="937.5" y="636.5">
+                + state_in_sysfs: unsigned int
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-936-650-263-26-0)" font-size="12px">
+            <text x="937.5" y="662.5">
+                + state_add_uevent_sent: unsigned int
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-936-676-263-26-0)" font-size="12px">
+            <text x="937.5" y="688.5">
+                + state_remove_uevent_sent: unsigned int
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-936-702-263-26-0)" font-size="12px">
+            <text x="937.5" y="714.5">
+                + uevent_suppress: unsigned int
+            </text>
+        </g>
+        <path d="M 365 777 L 286.24 777" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 294.12 772.5 L 285.12 777 L 294.12 781.5" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 776px; margin-left: 334px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: none; background-color: rgb(255, 255, 255); white-space: nowrap;">
+                                <span style="font-size: 12px ; text-align: left">
+                                    kobject
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="334" y="780" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="11px" text-anchor="middle">
+                    kobject
+                </text>
+            </switch>
+        </g>
+        <path d="M 527 0 L 913 0 L 938 25 L 938 295 L 527 295 L 527 0 Z" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 913 0 L 913 25 L 938 25" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe flex-start; width: 409px; height: 1px; padding-top: 32px; margin-left: 529px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: left;">
+                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: none; white-space: normal; overflow-wrap: normal;">
+                                <b>
+                                    <font style="font-size: 18px">
+                                        kobject
+                                    </font>
+                                </b>
+                                <br/>
+                                name: 对应sysfs的目录名
+                                <br/>
+                                entry: 用于连接到所属kset的链表中，用于将kobj挂在kset-&gt;list中
+                                <br/>
+                                parent:指向 父对象，形成层次结构，在sysfs中表现为父子目录的关系
+                                <br/>
+                                kernfs_node:sysfs中与该对象对应的文件节点对象
+                                <br/>
+                                kref:对象的应用计数
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="529" y="44" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="12px">
+                    kobject...
+                </text>
+            </switch>
+        </g>
+        <path d="M 954 1039 L 954 1013 L 1225 1013 L 1225 1039" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 954 1039 L 954 1429 L 1225 1429 L 1225 1039" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 954 1039 L 1225 1039" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" font-weight="bold" pointer-events="none" text-anchor="middle" font-size="12px">
+            <text x="1089" y="1030.5">
+                device_node
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-958-1044-263-26-0)" font-size="12px">
+            <text x="959.5" y="1056.5">
+                + *name: char
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-958-1070-263-26-0)" font-size="12px">
+            <text x="959.5" y="1082.5">
+                + phandle: phandle
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-958-1096-263-26-0)" font-size="12px">
+            <text x="959.5" y="1108.5">
+                + *full_name: char
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-958-1122-263-26-0)" font-size="12px">
+            <text x="959.5" y="1134.5">
+                + fwnode: fwnode_handle
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-958-1148-263-26-0)" font-size="12px">
+            <text x="959.5" y="1160.5">
+                + *properties: property
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-958-1174-263-26-0)" font-size="12px">
+            <text x="959.5" y="1186.5">
+                + *deadprops: property
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-958-1200-263-26-0)" font-size="12px">
+            <text x="959.5" y="1212.5">
+                + *parent: device_node
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-958-1226-263-26-0)" font-size="12px">
+            <text x="959.5" y="1238.5">
+                + *child: device_node
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-958-1252-263-26-0)" font-size="12px">
+            <text x="959.5" y="1264.5">
+                + *sibling: device_node
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-958-1278-263-26-0)" font-size="12px">
+            <text x="959.5" y="1290.5">
+                + kobj: kobject
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-958-1304-263-26-0)" font-size="12px">
+            <text x="959.5" y="1316.5">
+                + _flags: long
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-958-1330-263-26-0)" font-size="12px">
+            <text x="959.5" y="1342.5">
+                + *data: void
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-958-1356-263-26-0)" font-size="12px">
+            <text x="959.5" y="1368.5">
+                + unique_id: int
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-958-1382-263-26-0)" font-size="12px">
+            <text x="959.5" y="1394.5">
+                + unique_id: int
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-958-1408-263-26-0)" font-size="12px">
+            <text x="959.5" y="1420.5">
+                + *irq_trans: of_irq_controller
+            </text>
+        </g>
+        <path d="M 954 1744 L 954 1718 L 1225 1718 L 1225 1744" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 954 1744 L 954 1848 L 1225 1848 L 1225 1744" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 954 1744 L 1225 1744" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" font-weight="bold" pointer-events="none" text-anchor="middle" font-size="12px">
+            <text x="1089" y="1735.5">
+                of_device_id
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-958-1749-263-26-0)" font-size="12px">
+            <text x="959.5" y="1761.5">
+                + name: char[32]
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-958-1775-263-26-0)" font-size="12px">
+            <text x="959.5" y="1787.5">
+                + type: char[32]
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-958-1801-263-26-0)" font-size="12px">
+            <text x="959.5" y="1813.5">
+                + compatible: char[128]
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-958-1827-263-26-0)" font-size="12px">
+            <text x="959.5" y="1839.5">
+                + *data: void
+            </text>
+        </g>
+    </g>
+    <switch>
+        <g requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"/>
+        <a transform="translate(0,-5)" xlink:href="https://www.diagrams.net/doc/faq/svg-export-text-problems" target="_blank">
+            <text text-anchor="middle" font-size="10px" x="50%" y="100%">
+                Viewer does not support full SVG 1.1
+            </text>
+        </a>
+    </switch>
+</svg>
