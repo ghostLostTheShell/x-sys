@@ -10,7 +10,7 @@ set -e
 sudo mount /dev/mmcblk0p3 /mnt/tmp/
 set +e
 sudo rm -rf /mnt/tmp/*
-sudo cp -a out/bootfs/*  /mnt/tmp/  
+sudo cp out/bootfs/*  /mnt/tmp/  
 
 sudo umount  /mnt/tmp/
 

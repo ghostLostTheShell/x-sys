@@ -27,6 +27,9 @@ _INCLUDE_PACKGE += openssh-server
 _INCLUDE_PACKGE += openssh-client
 # 可以检测和设置连接到 PCI 总线的设备。
 _INCLUDE_PACKGE += pciutils
+_INCLUDE_PACKGE += usbutils
+# 用于启用和禁用无线设备的工具
+_INCLUDE_PACKGE += rfkill
 
 
 
@@ -74,7 +77,9 @@ build: $(tmp_build_dir)
 	echo "MaineCoon" | sudo tee $(tmp_build_dir)/etc/hostname
 
 	sudo mv $(tmp_build_dir)/* $(OUT)
+	sudo rm -rf $(OUT)/bin/qemu-aarch64-static
 	sudo rm -rf $(tmp_build_dir)
+
 
 
 clean:
