@@ -39,7 +39,8 @@ make: make-loader
 install: make
 	
 	cp $(src)/uboot.img $(out_root)
-	cp $(src)/idbloader.img $(out_root)
+	cp $(src)/rk3399_loader_v1.25.126.bin $(out_root)
+	cp $(src)/trust.img $(out_root)
 
 
 clean:

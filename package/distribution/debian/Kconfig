@@ -1,0 +1,36 @@
+
+config DEB-BIND9-DNSUTILS
+	bool "bind9-dnsutils"
+	depends on DEBIAN
+	help
+    The Berkeley Internet Name Domain (BIND 9) implements an Internet domain name server. BIND 9 is the most widely-used name server software on the Internet, and is supported by the Internet Software Consortium, www.isc.org.
+
+    This package delivers various client programs related to DNS that are derived from the BIND 9 source tree.
+      
+config DEB-DNSMASQ-BASE
+	bool "nsmasq-base"
+	depends on DEBIAN
+	help
+    Small caching DNS proxy and DHCP/TFTP server
+
+config DEB-IFUPDOWN
+	bool "ifupdown"
+	depends on DEBIAN
+	help
+    high level tools to configure network interfaces
+
+    This package provides the tools ifup and ifdown which may be used to configure (or, respectively, deconfigure) network interfaces based on interface definitions in the file /etc/network/interfaces.
+
+config DEB-OPENSSH-SERVER
+	bool "openssh-serve"
+	depends on DEBIAN
+	help
+    secure shell (SSH) server, for secure access from remote machines
+    This is the portable version of OpenSSH, a free implementation of the Secure Shell protocol as specified by the IETF secsh working group.
+
+config DEB-OPENSSH-CLIENT
+	bool "openssh-server"
+	depends on DEBIAN
+	help
+    secure shell (SSH) server, for secure access from remote machines
+    This is the portable version of OpenSSH, a free implementation of the Secure Shell protocol as specified by the IETF secsh working group.

@@ -2,6 +2,7 @@
 /debian_os_tmp_cache
 /out
 *.o
+*.ko
 
 !.gitignore
 

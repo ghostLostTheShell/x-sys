@@ -4,6 +4,45 @@
 #
 mainmenu "X-SYS $(XSYSVERSION) Configuration"
 
+config SYS_ARCH
+	string
+  default arm if ARM
+  default arm64 if ARM64
+
+config SYS_ARCHV
+  string
+  default arm64 if ARM64
+
+choice
+	prompt "Architecture select"
+	default ARM
+
+  config ARM
+	  bool "ARM architecture"
+
+  config ARM64
+	  bool "ARM64 architecture"
+
+  config X86
+    bool "X86 architecture"
+
+endchoice
+
+
+
+menu "ARM architecture"
+  depends on ARM || ARM64
+
+endmenu
+
+
+
+config COMPILE_PATH
+  string "Set compile path"
+  default ""
+  help
+    compile path
+
 source "package/Kconfig"
 source "bootloader/Kconfig"
 source "kernel/Kconfig"

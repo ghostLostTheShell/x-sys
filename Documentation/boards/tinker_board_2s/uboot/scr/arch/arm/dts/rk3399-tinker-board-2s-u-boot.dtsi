@@ -1,0 +1,151 @@
+// SPDX-License-Identifier: GPL-2.0+
+/*
+ * Copyright (C) 2019 Jagan Teki <jagan@amarulasolutions.com>
+ */
+#include "rk3399-u-boot.dtsi"
+#include "rk3399-sdram-lpddr4-100.dtsi"
+
+/ {
+	chosen {
+		stdout-path = "serial2:115200n8";
+		u-boot,spl-boot-order = &sdmmc, &sdhci;
+	};
+	
+	config {
+		u-boot,spl-payload-offset = <0x80000>; /* @ 512KB */
+		u-boot,mmc-env-offset = <0x5000>;      /* @  20KB */
+		u-boot,efi-partition-entries-offset = <0x200000>; /* 2MB */
+		u-boot,boot-led = "module_led";
+		sysreset-gpio = <&gpio1 RK_PA6 GPIO_ACTIVE_HIGH>;
+	};
+
+	vcc3v3_sys: vcc3v3-sys {
+		bootph-all;
+	};
+
+};
+
+&sdmmc {
+	bootph-all;
+};
+
+&pmucru {
+	bootph-all;
+};
+
+&pinctrl {
+	pmic {
+		bootph-all;
+		pmic_int_l: pmic-int-l {
+			bootph-all;
+		};
+	};
+	uart2c {
+		bootph-all;
+		uart2c_xfer: uart2c-xfer {
+				bootph-all;
+		};
+	};
+
+	sdmmc {
+		bootph-all;
+		sdmmc_bus1: sdmmc-bus1 {
+			bootph-all;
+		};
+
+		sdmmc_bus4: sdmmc-bus4 {
+			bootph-all;
+		};
+
+		sdmmc_clk: sdmmc-clk {
+			bootph-all;
+		};
+
+		sdmmc_cmd: sdmmc-cmd {
+			bootph-all;
+		};
+
+		sdmmc_cd: sdmmc-cd {
+			bootph-all;
+		};
+
+		sdmmc_wp: sdmmc-wp {
+			bootph-all;
+		};
+	};
+
+	spi1 {
+			spi1_clk: spi1-clk {
+				bootph-all;
+			};
+			spi1_cs0: spi1-cs0 {
+				bootph-all;
+			};
+			spi1_rx: spi1-rx {
+				bootph-all;
+			};
+			spi1_tx: spi1-tx {
+				bootph-all;
+			};
+	};
+};
+
+&gpio0 {
+		bootph-all;
+};
+
+&gpio1 {
+	bootph-all;
+};
+
+&power {
+	bootph-all;
+	power-domain@RK3399_PD_SD {
+		bootph-all;
+	};
+	power-domain@RK3399_PD_EMMC {
+		bootph-all;
+	};
+};
+
+
+&sdhci {
+	bootph-all;
+};
+
+&i2c0 {
+	bootph-all;
+};
+
+&rk808{
+		bootph-all;
+		regulators {
+			vdd_log: DCDC_REG1 { bootph-all; };
+
+			vdd_cpu_l: DCDC_REG2 { bootph-all; };
+
+			vcc_ddr: DCDC_REG3 { bootph-all; };
+
+			vcc_1v8: DCDC_REG4 { bootph-all; };
+
+			vcc1v8_dvp: LDO_REG1 { bootph-all; };
+
+			vcc3v0_tp: LDO_REG2 { bootph-all; };
+
+			vcc1v8_pmu: LDO_REG3 { bootph-all; };
+
+			vcc_sd: LDO_REG4 { bootph-all; };
+
+			vcca3v0_codec: LDO_REG5 { bootph-all; };
+
+			vcc_1v5: LDO_REG6 { bootph-all; };
+
+			vcca1v8_codec: LDO_REG7 { bootph-all; };
+
+			vcc_3v0: LDO_REG8 { bootph-all; };
+
+			vcc3v3_s3: SWITCH_REG1 {bootph-all;};
+
+			vcc3v3_s0: SWITCH_REG2 { bootph-all; };
+		};
+};

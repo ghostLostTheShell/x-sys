@@ -10,4 +10,24 @@ config BUSYBOX
 	  The utilities in BusyBox generally have fewer options than their full-featured GNU cousins; however, 
 	  the options that are included provide the expected functionality and behave very much like their GNU counterparts. 
 	  BusyBox provides a fairly complete environment for any small or embedded system.
+
+config USE_DISTRIBUTION
+	bool "use the distribution(Need to restart after configuration!!!)"
+	help
+    Build popular distros like debain, Arch etc
+
+choice
+    prompt "Current distribution"
+    depends on USE_DISTRIBUTION
+    help
+      Select distribution
+
+    config DEBIAN
+        bool "Debian Operating System!"
+        help
+          Debian is a complete Free Operating System!
+endchoice
+
+source "package/distribution/debian/Kconfig"
+
 endmenu

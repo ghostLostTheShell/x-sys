@@ -1,14 +1,21 @@
 #
 
-# 定义项目目录
-export project_root=$(shell pwd)
-export out_root=$(project_root)/out
-export rootfs=$(out_root)/rootfs
-export bootfs=$(out_root)/bootfs
-export scripts=$(project_root)/scripts
-export srctree=$(project_root)
+unexport LC_ALL
+LC_COLLATE=C
+LC_NUMERIC=C
+export LC_COLLATE LC_NUMERIC
+export SHELL = bash
 
-JOB=$(shell sed -n "/processor/p" /proc/cpuinfo|wc -l)
+# 定义项目目录
+export project_root = $(CURDIR)
+export out_root = $(project_root)/out
+export rootfs = $(out_root)/rootfs
+export bootfs = $(out_root)/bootfs
+export scripts = $(project_root)/scripts
+export srctree = $(project_root)
+
+include $(project_root)/.config
+export JOB=$(shell sed -n "/processor/p" /proc/cpuinfo|wc -l)
 
 unexport LC_ALL
 LC_COLLATE=C
@@ -16,25 +23,27 @@ LC_NUMERIC=C
 SHELL=/bin/bash
 
 export LC_COLLATE LC_NUMERIC
-export KERNEL=kernel8
-export ARCH=arm64
-export ARCHV=aarch64
-export COMPILE_PATH=/mnt/sda2/mypoject/X-sys/tool/compiler/gcc-linaro-11.0.1-2021.03-x86_64_aarch64-linux-gnu
+export ARCH = $(shell echo $(CONFIG_SYS_ARCH))
+export ARCHV = $(shell echo $(CONFIG_SYS_ARCHV))
+export COMPILE_PATH=/media/jun/8ed7ac20-d7ab-490a-961b-1653e4b39ec1/linaro/aarch64/gcc-linaro-13.0.0-2022.06-x86_64_aarch64-linux-gnu
 export CROSS_COMPILE=$(COMPILE_PATH)/bin/aarch64-linux-gnu-
 export HOSTCC	= gcc
 export HOSTCXX	= g++
 
-help:
-	
-	@echo "现在还不能帮到你什么呢!!"
 
+#项目基础目录
+$(out_root):
+	mkdir $@
 
-include $(project_root)/.config
-include $(project_root)/package/Makefile
-include $(project_root)/bootloader/Makefile
-include $(project_root)/kernel/Makefile
+$(rootfs): $(out_root)
+	@if [ -d $@ ] ; then : ; else mkdir $@; fi ;
+
+$(bootfs): $(out)
+	@if [ -d $@ ] ; then : ; else mkdir $@; fi ;
+
 ##
 include $(project_root)/scripts/Kbuild.include
+
 
 PHONY += scripts_basic
 scripts_basic:
@@ -44,19 +53,8 @@ scripts_basic:
 config: FORCE
 	$(Q)$(MAKE) $(build)=scripts/kconfig $@
 
-%config: FORCE
+%config:
 	$(Q)$(MAKE) $(build)=scripts/kconfig $@
-
-
-$(out_root):
-	mkdir $@
-
-$(rootfs): $(out_root)
-#创建rootfs并初始化它
-	mkdir $@
-	
-# 	TODP 添加config 控制开关
-	#$(scripts)/initrootfs.sh $@
 
 
 
@@ -75,22 +73,44 @@ clean: out_root-clean
 rootfs_image:
 	echo rootfs_image::功能未完成
 
-debian@build: $(rootfs)
-
-	make -C scripts/build_debain build OUT=$(rootfs)
-
-
-debian@clean:
+clean@debian:
 	make -C scripts/build_debain clean OUT=$(rootfs)
 
-
-build: debian@build kernel@install bootloader@install
+build: kernel@install bootloader@install
 	@echo "成功"
 
+## 其它子模块导入
+include $(project_root)/package/Makefile
+include $(project_root)/bootloader/Makefile
+include $(project_root)/kernel/Makefile
 
-list-var:
-	@echo "JOB\t$(JOB)"
-	@echo "package-y\t"$(package-y)
+
+PHONY += help
+help:
+
+	@echo		'bootloader builder:'
+	@echo		'	命令格式为: [subcommand]@bootloader'
+	@echo		'	help@bootloader	--查看详情'
+	@echo		'--------------------------------'
+	@echo		'kernel builder:'
+	@echo		'	命令格式为: [subcommand]@kernel'
+	@echo		'	help@kernel	--查看详情'
+
+PHONY += showenv
+
+showenv:
+	@echo "project_root:	$(project_root)"
+	@echo "dist_dir:	$(dist_dir)"
+	@echo "shell:	$(SHELL)"
+	@echo "CURDIR: $(CURDIR)"
+	@echo "COMPILE_PATH: $(COMPILE_PATH)"
+	@echo "PATH: $(PATH)"
+	@echo "ARCH: $(ARCH)"
+	@echo "ARCHV: $(ARCHV)"
+
 
 PHONY += FORCE
 FORCE:
+
+#
+.PHONY: $(PHONY)

@@ -8,42 +8,17 @@ bootloader-$(CONFIG_U-BOOT)+=u-boot
 
 ##拉取源码
 
-
-#TODO 根据actions 生成目标
-action+=clean
-action+=make
-action+=install
-action+=fetch-src
-
-define action_rule
-
-bootloader@$(1):
-	make -C $(bootloader_pwd)/$(bootloader-y)
-
-endef
-
-
-# $(foreach c, $(action), $(eval $(call action_rule,$(c))))
-
-
-bootloader@fetch-src:
-	make -C $(bootloader_pwd)/$(bootloader-y) fetch-src
-
-bootloader@clean:
+%@bootloader: $(bootfs)
 	@if [ "$(bootloader-y)" == "" ]; then echo "未选择bootloader"; exit 1 ; fi
-	make -C $(bootloader_pwd)/$(bootloader-y) clean
+	make -C $(bootloader_pwd)/$(bootloader-y) $(subst @bootloader, , $@ ) --no-print-directory
 
-# bootloader@dtb:
-# 	@if [ "$(bootloader-y)" == "" ]; then echo "未选择bootloader"; exit 1 ; fi
-# 	make -C $(bootloader_pwd)/$(bootloader-y) dtb
 
-bootloader@make:
-	@if [ "$(bootloader-y)" == "" ]; then echo "未选择bootloader"; exit 1 ; fi
-	make -C $(bootloader_pwd)/$(bootloader-y) make
+PHONY += help@bootloader
+help@bootloader:
 
-bootloader@menuconfig:
-	@if [ "$(bootloader-y)" == "" ]; then echo "未选择bootloader"; exit 1 ; fi
-	make -C $(bootloader_pwd)/$(bootloader-y) menuconfig
-
-bootloader@install:
-		make -C $(bootloader_pwd)/$(bootloader-y) install
+	@echo		'bootloader targets:'
+	@echo		'	当前编译的uboot为: $(bootloader-y)'
+	@echo		'	install@bootloader			- 安装bootloader到指定目录默认为 $(dist_dir) 目录'
+	@echo		'	clean@bootloader			- 移除所有生成的文件, 但是保留配置文件'
+	@echo		'	distclean@bootloader			- 移除所有生成的文件'
+	@echo		'	modules_install@bootloader		- 安装kernel模块到 $(rootfs)'

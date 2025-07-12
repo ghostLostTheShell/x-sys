@@ -18,6 +18,8 @@ source = args.source
 if not source.endswith("/"):
     source = source + "/"
 
+
+
 for curDir, dirs, files in os.walk(source):
     for file in files:
         if file.endswith(".ko"):
