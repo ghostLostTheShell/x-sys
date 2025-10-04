@@ -11,7 +11,6 @@ ATF_SRC_DIR=$(CWD)/arm-trusted-firmware
 export BL31=$(CWD)/rk3399_bl31_v1.35.elf
 
 ifeq ($(bootfs), "")
-
 	$(error bootfs 未指定)
 endif
 
@@ -19,7 +18,6 @@ $(bootfs):
 	mkdir $(bootfs)
 
 $(src):
-
 	#git clone $(U-BOOT_GIT_URI) $(src)
 
 fetch-src: $(src) 
